@@ -188,4 +188,5 @@
 <string name="dolby_profile_video">Movie/Video</string>
 <string name="dolby_profile_work">Work</string>
 <string name="dolby_warm">Warm</string>
+    <string name="dolby_notification_listener_label">Dolby Atmos Service</string>
 </resources>
